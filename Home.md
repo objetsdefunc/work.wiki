@@ -36,6 +36,8 @@ https://vimeo.com/8235717
 
 https://www.youtube.com/watch?v=k81OaT_P6K0
 
+![](https://github.com/objetsdefunc/work/blob/main/async.JPG)
+
 - Concurrency!
    - async/await specifically (TAP)
    - Asynchronous (I/O, Events)
