@@ -21,9 +21,12 @@ https://www.youtube.com/watch?v=wASCH_gPnDw
 
 https://vimeo.com/8235717
 
-Modelling
+- Modelling
    - Quite "abstract", but for me that's not an insult
    - Not practical? But practice can't be divorced from theory (Chesterton?)
    - There's no substitute for thinking
    - Jackson Requirements book
+   - The benefit is in the -ing, the model-ing, not so much the model (diagram)
+   - Ubiquitous Language is also about the discussion, the thrashing out of the shared (mis)understanding
+
 
