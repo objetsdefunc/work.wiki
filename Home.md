@@ -38,7 +38,7 @@ https://www.youtube.com/watch?v=k81OaT_P6K0
 
 ![](https://github.com/objetsdefunc/work/blob/main/async.JPG)
 
-- Concurrency!
+- Concurrency! (Doing more than one thing at once - kinda)
    - async/await specifically (TAP)
    - Asynchronous (I/O, Events)
    - Parallelism (CPU-bound)
@@ -46,3 +46,4 @@ https://www.youtube.com/watch?v=k81OaT_P6K0
    - Concurrency (not standard)
       - Parallelism (More than one thing at a time using threads)
       - Asynchrony (Release the thread, don't block)
+   - The whole point is it's clean, it's normal, no callbacks
