@@ -7,4 +7,14 @@ https://www.youtube.com/watch?v=wASCH_gPnDw
   - Undo!
 -  Clojure is a response to building big multi-threaded systems using OO
    - https://youtu.be/wASCH_gPnDw?t=2243
+   - Talks about the problems
+   - Identity and value
+   - Immutable objects fix this (where they can be used obviously)
+      - But why use mutable objects except with regard to I/O (UI, Storage, etc.)? And Clojure still has to do I/O, right?
+         - Haskell video - box that gets hot
+   - (KH quadrant diagram)
+   - Observables!!
+      - https://youtu.be/wASCH_gPnDw?t=3095
+
+
 
