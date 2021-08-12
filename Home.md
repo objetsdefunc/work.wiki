@@ -1,4 +1,4 @@
-Expert to Expert: Rich Hickey and Brian Beckman - Inside Clojure
+# Expert to Expert: Rich Hickey and Brian Beckman - Inside Clojure
 
 https://www.youtube.com/watch?v=wASCH_gPnDw
 - Intro to Clojure
@@ -17,4 +17,12 @@ https://www.youtube.com/watch?v=wASCH_gPnDw
       - https://youtu.be/wASCH_gPnDw?t=3095
 
 
+# Modeling in the age of Agility
+
+https://vimeo.com/8235717
+
+Modelling
+   - Quite "abstract", but for me that's not an insult
+   - Not practical? But practice can't be divorced from theory (Chesterton?)
+   - There's no substitute for thinking
 
