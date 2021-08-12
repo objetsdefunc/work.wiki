@@ -25,4 +25,5 @@ Modelling
    - Quite "abstract", but for me that's not an insult
    - Not practical? But practice can't be divorced from theory (Chesterton?)
    - There's no substitute for thinking
+   - Jackson Requirements book
 
