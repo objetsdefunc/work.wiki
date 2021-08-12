@@ -32,3 +32,15 @@ https://vimeo.com/8235717
    - Ubiquitous Language is also about the discussion, the thrashing out of the shared (mis)understanding
 
 
+# Webcast: Asynchronous Programming Demystified
+
+https://www.youtube.com/watch?v=k81OaT_P6K0
+
+- Concurrency!
+   - async/await specifically (TAP)
+   - Asynchronous (I/O, Events)
+   - Parallelism (CPU-bound)
+   - Nothing to do with threads
+   - Concurrency (not standard)
+      - Parallelism (More than one thing at a time using threads)
+      - Asynchrony (Release the thread, don't block)
